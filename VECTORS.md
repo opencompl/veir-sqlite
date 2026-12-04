@@ -88,12 +88,12 @@ See [the vector tracker](vectors/README.md) for regeneration and scoring command
 
 | | Value |
 |---|---|
-| veir | [6af0debb68242ca4ac87d4067a43e52518dc3d73](https://github.com/opencompl/veir/commit/6af0debb68242ca4ac87d4067a43e52518dc3d73) |
-| veir-opt SHA256 | `a3840349fce8ca61a9de73e24f542745af323e2387735d767999ce2171569dd2` |
+| veir | [16e4b738cb48461728a29db1efe8f6fafe490582](https://github.com/opencompl/veir/commit/16e4b738cb48461728a29db1efe8f6fafe490582) |
+| veir-opt SHA256 | `e4c93f7b760cee65b420813a11530e87825f5d4f16d06d32f5297af8b66abd63` |
 | SQLite | 3530300 |
 | SQLite SHA256 | `87497ab605bedd0dbee27a209c1eeff8c89b229b13f921a7efdbb81a13f779fd` |
 | Corpus target | `x86_64-unknown-linux-gnu` |
 | Clang flags | `-O3` |
 | Clang | clang version 23.1.0 (https://github.com/llvm/llvm-project ea7d852a70e8bdfaf601d6626a760f9771b2c4b4) |
 | Cases manifest SHA256 | `400712c0e4f7b914f7900ddddae1e0bff03f93a31b23bc997e9937b93fd0e937` |
-| Scored | 2026-12-03 22:34 UTC |
+| Scored | 2026-12-04 00:03 UTC |
