@@ -50,8 +50,8 @@ See [the LLVM tracker](llvm/README.md) for the selected libraries, build configu
 
 | | Value |
 |---|---|
-| veir | [6d28d581c624249e0e66ade3427996dc8a76202f](https://github.com/opencompl/veir/commit/6d28d581c624249e0e66ade3427996dc8a76202f) |
-| veir-opt SHA256 | `e10035e56873003e1a5be7c0a53aad9b873368bd58628a51ee64aa367371567a` |
+| veir | [ec60e841aebe3939f161842a92378f90b18ea00f](https://github.com/opencompl/veir/commit/ec60e841aebe3939f161842a92378f90b18ea00f) |
+| veir-opt SHA256 | `ce7db8de70847bb6f9b6355320b60784f96febb934543e5d3e58dfbc6430e8f4` |
 | LLVM source | [6a2d309c7d204730a9a35f3261f8448efeb6c5e3](https://github.com/llvm/llvm-project/commit/6a2d309c7d204730a9a35f3261f8448efeb6c5e3) |
 | Corpus target | `x86_64-pc-linux-gnu` |
 | Optimization | `-O3 -fno-vectorize -fno-slp-vectorize` |
@@ -59,4 +59,4 @@ See [the LLVM tracker](llvm/README.md) for the selected libraries, build configu
 | MLIR import | LLVM version 24.0.0git |
 | Corpus manifest SHA256 | `88fb4d8258f3b694a06bc90aecae6e274728ddcbee315817767a313e339933a8` |
 | Timeout | 30s per invocation |
-| Scored | 2026-12-20 21:38 UTC |
+| Scored | 2026-12-21 16:07 UTC |
